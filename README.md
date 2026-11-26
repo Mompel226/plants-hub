@@ -20,14 +20,14 @@ by **Dr Daniel Mompel Riera**
 
 </div>
 
-![The Plants Hub: the plant grown in its field, the stages along the bottom, the field notebook at the right](docs/img/screen.jpg)
+![The Plants Hub: the seedling's roots going down into the soil, the stages along the bottom, the field notebook at the right](docs/img/screen.jpg)
 
 ---
 
 ## 🧭 Where this sits
 
 This is one **shelf** of the [Biology Hub](https://nlcsbiology.com/biology-hub/), the front
-door to every Biology app at NLCS Jeju. A student goes front door → this shelf → a lab. The other
+door to every Biology app on nlcsbiology.com. A student goes front door → this shelf → a lab. The other
 shelves are the [Human Body Hub](https://nlcsbiology.com/human-body-hub/) (topics 7 and 9–16)
 the [Life on Earth Hub](https://nlcsbiology.com/life-on-earth-hub/) (topics 1 and 17–21) and
 [Foundations](https://nlcsbiology.com/foundations-hub/) (topics 2–5). The link at the top of the page goes back up.
